@@ -1,5 +1,5 @@
 import React,{useEffect,useState}from'react';import{Menu,X,ArrowUpRight,GraduationCap,Heart,Star,Scissors,Sparkles,Flower2,Phone,Mail,MapPin,Send,CheckCircle,CalendarDays,Users,BookOpen,Camera,ChevronDown,Globe,Lock,LayoutDashboard,LogOut,Plus,Trash2,Search}from'lucide-react';
-const API=import.meta.env.VITE_API_URL||'http://localhost:5000/api';
+const API=import.meta.env.VITE_API_URL||'https://bez-beauty-college.vercel.app/api';
 
 
 
