@@ -1,0 +1,21 @@
+[build]
+  base = "client"
+  command = "npm run build"
+  publish = "dist"
+
+# Explicitly set the MIME type for JavaScript files to fix the error
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Content-Type = "text/javascript; charset=utf-8"
+
+[[headers]]
+  for = "/*.mjs"
+  [headers.values]
+    Content-Type = "text/javascript; charset=utf-8"
+
+# Add SPA redirects if you are using React Router (prevents 404 on refresh)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
